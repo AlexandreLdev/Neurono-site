@@ -104,7 +104,10 @@ footer a{margin:0 8px}
 @keyframes shk{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 .qmsg{min-height:0;margin:6px 4px 0;font-weight:900;font-size:18px;text-align:center}
 .qmsg a{display:inline-block;margin-top:10px;background:#FFD54A;color:#4a2e00;text-decoration:none;padding:11px 22px;border-radius:16px;box-shadow:0 5px 0 #c99a00}
-@media (max-width:600px){.phones{gap:10px}.phones .phone{width:46%;border-width:6px;border-radius:26px}}
+/* téléphones à la taille d’un vrai téléphone */
+.phone,.phones .phone{width:300px;max-width:78vw;border-radius:46px;border-width:10px;position:relative}
+.phones{flex-wrap:wrap;gap:28px}
+@media (max-width:600px){.phones{flex-direction:column;align-items:center;gap:6px}.phone,.phones .phone{width:78vw;border-radius:40px;border-width:9px}}
 </style>
 </head>
 <body>
