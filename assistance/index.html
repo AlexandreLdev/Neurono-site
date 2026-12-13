@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neurono – Assistance</title>
+<link rel="icon" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, clear help page for a quiz app
+   IDEA: the app's own blue home screen, with white cards
+   PICTURE: big contact card at the top
+   COLOUR and TYPE: Neurono blue gradient, white cards, Nunito
+   LAYOUT: single calm column, contact first, then FAQ */
+:root{color-scheme:light dark;--bg:light-dark(#2C70C2,#0f2340);--card:light-dark(#ffffff,#16233a);--ink:light-dark(#22303f,#e6eefa);--soft:light-dark(#5b6b7f,#a9b8cc);--line:light-dark(#e6ecf3,#26354d);--accent:#1CB0F6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(170deg,#56A6F2,var(--bg) 55%,#1B4F96);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;font-weight:600;min-height:100vh;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) 18px 48px}
+header{color:#fff;text-align:center;margin-bottom:26px}
+.logo{width:96px;height:96px;filter:drop-shadow(0 6px 12px rgba(0,30,80,.35))}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.05;margin:14px 0 6px;font-weight:900;text-wrap:balance}
+header p{margin:0;color:#dbeaff;font-size:18px}
+.card{background:var(--card);border-radius:22px;padding:22px;margin-bottom:16px;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+.contact{text-align:center}
+.contact h2{margin:0 0 6px;font-size:24px;font-weight:900}
+.mail{display:inline-block;margin-top:10px;background:#58CC02;color:#fff;font-weight:900;font-size:clamp(15px,4.2vw,18px);white-space:nowrap;text-decoration:none;padding:14px 22px;border-radius:16px;box-shadow:0 5px 0 #46A302;overflow-wrap:anywhere}
+.mail:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{color:var(--soft);font-size:15px;margin-top:10px}
+h3{margin:0 0 12px;font-size:22px;font-weight:900}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+summary::after{content:"+";font-weight:900;color:var(--accent);font-size:22px}
+details[open] summary::after{content:"–"}
+details p{margin:6px 0 0;color:var(--soft)}
+footer{text-align:center;color:#dbeaff;font-size:15px;margin-top:22px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="/"><img class="logo" src="/img/logo.png" alt="Neurono"></a>
+    <h1>Assistance Neurono</h1>
+    <p>Le quiz de culture générale, un défi par jour.</p>
+  </header>
+
+  <section class="card contact">
+    <h2>Une question, un souci ?</h2>
+    <p>Écris-nous, on te répond en général sous 48 h.</p>
+    <a class="mail" href="mailto:neurono.contact@gmail.com">neurono.contact@gmail.com</a>
+    <p class="small">Indique le modèle de ton téléphone et, si possible, une capture d’écran du problème.</p>
+  </section>
+
+  <section class="card">
+    <h3>Questions fréquentes</h3>
+    <details><summary>Comment marche le défi du jour ?</summary><p>Chaque jour, un nouveau thème et 10 questions adaptées à ton niveau. Réussis un défi chaque jour pour faire grandir ta série.</p></details>
+    <details><summary>J’ai perdu toutes mes vies, que faire ?</summary><p>Une vie revient automatiquement au bout d’un moment. Tu peux aussi regarder une courte vidéo pour en récupérer une. Ton défi en cours est gardé : tu reprends là où tu t’étais arrêté(e).</p></details>
+    <details><summary>Comment réviser mes erreurs ?</summary><p>Va dans l’onglet Réviser : tu peux t’entraîner sur les questions ratées et relire le corrigé détaillé de chaque défi.</p></details>
+    <details><summary>Faut-il créer un compte ?</summary><p>Non, tu peux jouer sans compte. Le compte sert à sauvegarder ta progression, à la retrouver sur un autre téléphone et à ajouter des ami(e)s.</p></details>
+    <details><summary>Comment ajouter un(e) ami(e) ?</summary><p>Profil → Mes ami(e)s → Rechercher, puis envoie une demande. Ton ami(e) reçoit une notification et l’accepte depuis son profil.</p></details>
+    <details><summary>Je ne reçois pas les rappels</summary><p>Vérifie que les notifications de Neurono sont activées dans Réglages → Notifications → Neurono sur ton iPhone.</p></details>
+    <details><summary>Comment supprimer mon compte ?</summary><p>Dans l’app : Profil → Réglages (roue dentée) → Supprimer mon compte. Toutes tes données sont effacées. Tu peux aussi nous écrire à l’adresse ci-dessus.</p></details>
+  </section>
+
+  <footer>
+    <a href="/">Accueil</a> · <a href="/confidentialite/">Politique de confidentialité</a> · © 2026 Neurono
+  </footer>
+</div>
+</body>
+</html>
